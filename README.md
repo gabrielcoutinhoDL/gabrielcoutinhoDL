@@ -42,13 +42,17 @@ Sou desenvolvedor Full Stack e o primeiro dev de sistemas da empresa onde trabal
 
 ## 🧬 Linha evolutiva
 
-<p align="center">
-  <b>🚚 Operação</b><br><sub>caminhões, peças, estoque</sub>
-  &nbsp;&nbsp;➜&nbsp;&nbsp;
-  <b>💻 Dev Full Stack</b><br><sub>Python, Flask, React</sub>
-  &nbsp;&nbsp;➜&nbsp;&nbsp;
-  <b>🧠 Orquestrador de IA</b><br><sub>uma equipe inteira debaixo do pano</sub>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="200">🚚<br><b>Operação</b><br><sub>caminhões, peças, estoque</sub></td>
+    <td align="center"><b>➜</b></td>
+    <td align="center" width="200">💻<br><b>Dev Full Stack</b><br><sub>Python, Flask, React</sub></td>
+    <td align="center"><b>➜</b></td>
+    <td align="center" width="200">🧠<br><b>Orquestrador de IA</b><br><sub>uma equipe inteira debaixo do pano</sub></td>
+  </tr>
+</table>
+</div>
 
 ---
 
